@@ -110,6 +110,17 @@ let aiTools = [
     link: "https://www.anthropic.com/claude",
     tags: ["Text Generation", "Anthropic"],
   },
+  {
+    id: 17,
+    name: "Agent QA",
+    description:
+      "A source-available framework for evaluating AI agents on repeatable browser and mobile tasks, with trajectory capture and pass/fail assertions. The package has no software fee for permitted use; configured model, browser, or device providers may charge.",
+    category: "code",
+    price: "free",
+    hasApi: "no",
+    link: "https://github.com/vostride/agent-qa",
+    tags: ["Agent Evaluation", "Software Testing", "FSL-1.1-ALv2"],
+  },
 ];
 
 // DOM Elements
